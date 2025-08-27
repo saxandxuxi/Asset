@@ -1,0 +1,23 @@
+# 核心框架（LangChain生态）
+langchain>=0.1.0,<0.2.0  # 兼容代码中langchain_community的使用
+langchain-community>=0.0.18,<0.1.0  # 确保DirectoryLoader等加载器API兼容
+
+# 文档加载依赖
+python-docx>=1.0.0  # Docx2txtLoader依赖（处理docx）
+docx2txt>=0.8  # 显式指定docx转换依赖
+unstructured>=0.10.30,<0.11.0  # 兼容UnstructuredPDFLoader，避免API变更
+pdf2image>=1.16.3  # unstructured处理PDF的依赖
+pillow>=9.5.0  # pdf2image的图像处理依赖
+
+# 嵌入模型相关
+sentence-transformers>=2.2.2,<3.0.0  # 兼容HuggingFaceEmbeddings
+transformers>=4.34.0,<4.39.0  # 与sentence-transformers匹配，支持BGE模型
+
+numpy>=1.24.0  # torch和embeddings的基础依赖
+
+# 向量数据库
+chromadb>=0.4.15,<0.5.0  # 兼容Chroma.from_documents及persist方法
+pydantic>=1.10.0,<2.0.0  # chromadb依赖的模型验证库（避免2.x版本冲突）
+
+# 其他工具
+tqdm>=4.65.0  # 进度条支持（部分库隐含依赖）

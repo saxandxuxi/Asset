@@ -1,0 +1,452 @@
+[
+  {
+    "asset_id": 1233,
+    "asset_name": "丙类库房",
+    "answer": "{\n    \"asset_name\": \"丙类库房\",\n    \"asset_id\": \"1233\",\n    \"operate_type\": \"厂房加配套设施,场地租赁\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 5631,
+    "asset_name": "主席台",
+    "answer": "{\n    \"asset_name\": \"主席台\",\n    \"asset_id\": \"5631\",\n    \"operate_type\": \"场地租赁\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 5591,
+    "asset_name": "体育场",
+    "answer": "{\n    \"asset_name\": \"体育场\",\n    \"asset_id\": \"5591\",\n    \"operate_type\": \"体育馆,篮球场,足球场,网球场,其他球场,场地租赁,自动贩售机\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 3685,
+    "asset_name": "值班室",
+    "answer": "{\n    \"asset_name\": \"值班室\",\n    \"asset_id\": \"3685\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,社区综合服务站,智慧驿站\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 7591,
+    "asset_name": "停车位",
+    "answer": "{\n    \"asset_name\": \"停车位\",\n    \"asset_id\": \"7591\",\n    \"operate_type\": \"路边停车位,停车场车位,充电桩\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 3301,
+    "asset_name": "储藏间",
+    "answer": "{\n          \"asset_name\": \"储藏间\",\n          \"asset_id\": \"3301\",\n          \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,场地租赁\"\n        }",
+    "result": "success"
+  },
+  {
+    "asset_id": 7547,
+    "asset_name": "充电桩",
+    "answer": "{\n    \"asset_name\": \"充电桩\",\n    \"asset_id\": \"7547\",\n    \"operate_type\": \"充电桩\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 9427,
+    "asset_name": "分集水器",
+    "answer": "{\n    \"asset_name\": \"分集水器\",\n    \"asset_id\": \"9427\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 3552,
+    "asset_name": "制冷机房",
+    "answer": "{\n    \"asset_name\": \"制冷机房\",\n    \"asset_id\": \"3552\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 9735,
+    "asset_name": "卫生间",
+    "answer": "{\n    \"asset_name\": \"卫生间\",\n    \"asset_id\": \"9735\",\n    \"operate_type\": \"自动贩售机\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 6629,
+    "asset_name": "变电所",
+    "answer": "{\n  \"asset_name\": \"变电所\",\n  \"asset_id\": \"6629\",\n  \"operate_type\": \"分布式光伏发电（入网、工业）\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 9432,
+    "asset_name": "品牌餐饮",
+    "answer": "{\n    \"asset_name\": \"品牌餐饮\",\n    \"asset_id\": \"9432\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,中央厨房\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 1803,
+    "asset_name": "商业商铺",
+    "answer": "{\n    \"asset_name\": \"商业商铺\",\n    \"asset_id\": \"1803\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,社区综合服务站,智慧驿站,文化创意品销售区\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 3629,
+    "asset_name": "商业商铺（无餐饮条件）",
+    "answer": "{\n    \"asset_name\": \"商业商铺（无餐饮条件）\",\n    \"asset_id\": \"3629\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,社区综合服务站,智慧驿站,文化创意品销售区\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 2787,
+    "asset_name": "器材库",
+    "answer": "{\n    \"asset_name\": \"器材库\",\n    \"asset_id\": \"2787\",\n    \"operate_type\": \"场地租赁\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 2637,
+    "asset_name": "女卫生间",
+    "answer": "{\n    \"asset_name\": \"女卫生间\",\n    \"asset_id\": \"2637\",\n    \"operate_type\": \"自动贩售机\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 9455,
+    "asset_name": "女厕所",
+    "answer": "{\n    \"asset_name\": \"女厕所\",\n    \"asset_id\": \"9455\",\n    \"operate_type\": \"自动贩售机\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 4906,
+    "asset_name": "小卖",
+    "answer": "{\n    \"asset_name\": \"小卖\",\n    \"asset_id\": \"4906\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 9367,
+    "asset_name": "库房",
+    "answer": "{\n    \"asset_name\": \"库房\",\n    \"asset_id\": \"9367\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,社区综合服务站,智慧驿站,场地租赁,厂房加配套设施,中央厨房,园区企业文化实践基地,文化创意品销售区,生态农产品经营区\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 8502,
+    "asset_name": "扩声功放室",
+    "answer": "{\n    \"asset_name\": \"扩声功放室\",\n    \"asset_id\": \"8502\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 5939,
+    "asset_name": "换热机房",
+    "answer": "{\n    \"asset_name\": \"换热机房\",\n    \"asset_id\": \"5939\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,社区综合服务站,智慧驿站\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 4510,
+    "asset_name": "排烟井",
+    "answer": "{\n    \"asset_name\": \"排烟井\",\n    \"asset_id\": \"4510\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 5973,
+    "asset_name": "排烟机房",
+    "answer": "{\n    \"asset_name\": \"排烟机房\",\n    \"asset_id\": \"5973\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 7527,
+    "asset_name": "排球场",
+    "answer": "{\n    \"asset_name\": \"排球场\",\n    \"asset_id\": \"7527\",\n    \"operate_type\": \"其他球场,场地租赁\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 4734,
+    "asset_name": "排风井",
+    "answer": "{\n    \"asset_name\": \"排风井\",\n    \"asset_id\": \"4734\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 4989,
+    "asset_name": "接见大厅",
+    "answer": "{\n  \"asset_name\": \"接见大厅\",\n  \"asset_id\": \"4989\",\n  \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,社区综合服务站,智慧驿站\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 1888,
+    "asset_name": "文化公园1号商铺",
+    "answer": "{\n    \"asset_name\": \"文化公园1号商铺\",\n    \"asset_id\": \"1888\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,文化创意品销售区\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 1889,
+    "asset_name": "文化公园2号商铺",
+    "answer": "{\n    \"asset_name\": \"文化公园2号商铺\",\n    \"asset_id\": \"1889\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,文化创意品销售区\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 1890,
+    "asset_name": "文化公园3号商铺",
+    "answer": "{\n    \"asset_name\": \"文化公园3号商铺\",\n    \"asset_id\": \"1890\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,文化创意品销售区\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 3636,
+    "asset_name": "文化公园中轴广场",
+    "answer": "{\n    \"asset_name\": \"文化公园中轴广场\",\n    \"asset_id\": \"3636\",\n    \"operate_type\": \"灯杆广告位,候车亭广告位,屏显广告位,自动贩售机,自助打印机,自助彩票机,图书租赁点,场地租赁,儿童收费乐园\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 3889,
+    "asset_name": "文化公园亭子",
+    "answer": "{\n    \"asset_name\": \"文化公园亭子\",\n    \"asset_id\": \"3889\",\n    \"operate_type\": \"自动贩售机,图书租赁点\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 7958,
+    "asset_name": "文化公园停车位",
+    "answer": "{\n    \"asset_name\": \"文化公园停车位\",\n    \"asset_id\": \"7958\",\n    \"operate_type\": \"路边停车位,停车场车位,充电桩\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 8166,
+    "asset_name": "文化公园北广场",
+    "answer": "{\n    \"asset_name\": \"文化公园北广场\",\n    \"asset_id\": \"8166\",\n    \"operate_type\": \"灯杆广告位,候车亭广告位,屏显广告位,自动贩售机,自助打印机,自助彩票机,图书租赁点,智慧驿站,扫码自行车,扫码电动车,场地租赁,儿童收费乐园\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 8230,
+    "asset_name": "文化公园南广场",
+    "answer": "{\n    \"asset_name\": \"文化公园南广场\",\n    \"asset_id\": \"8230\",\n    \"operate_type\": \"灯杆广告位,候车亭广告位,屏显广告位,自动贩售机,自助打印机,自助彩票机,图书租赁点,智慧驿站,扫码自行车,扫码电动车,场地租赁,儿童收费乐园\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 103,
+    "asset_name": "文化公园卫生间",
+    "answer": "{\n    \"asset_name\": \"文化公园卫生间\",\n    \"asset_id\": \"103\",\n    \"operate_type\": \"自动贩售机\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 7344,
+    "asset_name": "文化公园商业用房",
+    "answer": "{\n    \"asset_name\": \"文化公园商业用房\",\n    \"asset_id\": \"7344\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,社区综合服务站,智慧驿站,文化创意品销售区\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 4710,
+    "asset_name": "文化公园夜间商业区",
+    "answer": "{\n    \"asset_name\": \"文化公园夜间商业区\",\n    \"asset_id\": \"4710\",\n    \"operate_type\": \"自动贩售机,图书租赁点,场地租赁,文化创意品销售区\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 4668,
+    "asset_name": "文化公园女厕",
+    "answer": "{\n    \"asset_name\": \"文化公园女厕\",\n    \"asset_id\": \"4668\",\n    \"operate_type\": \"自动贩售机\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 5609,
+    "asset_name": "文化公园无障碍卫生间",
+    "answer": "{\n  \"asset_name\": \"文化公园无障碍卫生间\",\n  \"asset_id\": \"5609\",\n  \"operate_type\": \"自动贩售机\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 4488,
+    "asset_name": "文化公园杂物间",
+    "answer": "{\n    \"asset_name\": \"文化公园杂物间\",\n    \"asset_id\": \"4488\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,社区综合服务站,智慧驿站\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 1777,
+    "asset_name": "文化公园男厕",
+    "answer": "{\n  \"asset_name\": \"文化公园男厕\",\n  \"asset_id\": \"1777\",\n  \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 7080,
+    "asset_name": "文化公园综合服务用房",
+    "answer": "{\n    \"asset_name\": \"文化公园综合服务用房\",\n    \"asset_id\": \"7080\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,社区综合服务站,智慧驿站\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 5204,
+    "asset_name": "文化公园绿地",
+    "answer": "{\n    \"asset_name\": \"文化公园绿地\",\n    \"asset_id\": \"5204\",\n    \"operate_type\": \"自动贩售机,图书租赁点,扫码自行车,扫码电动车,篮球场,足球场,网球场,其他球场,场地租赁,儿童收费乐园,萌宠乐园\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 5242,
+    "asset_name": "无障碍卫生间",
+    "answer": "{\n    \"asset_name\": \"无障碍卫生间\",\n    \"asset_id\": \"5242\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 2061,
+    "asset_name": "无障碍厕所",
+    "answer": "{\n    \"asset_name\": \"无障碍厕所\",\n    \"asset_id\": \"2061\",\n    \"operate_type\": \"自动贩售机\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 5931,
+    "asset_name": "服务间",
+    "answer": "{\n    \"asset_name\": \"服务间\",\n    \"asset_id\": \"5931\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,社区综合服务站,智慧驿站\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 3809,
+    "asset_name": "楼梯",
+    "answer": "{\n    \"asset_name\": \"楼梯\",\n    \"asset_id\": \"3809\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 7822,
+    "asset_name": "水井",
+    "answer": "{\n    \"asset_name\": \"水井\",\n    \"asset_id\": \"7822\",\n    \"operate_type\": \"源水生产加工\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 1739,
+    "asset_name": "污水泵间",
+    "answer": "{\n    \"asset_name\": \"污水泵间\",\n    \"asset_id\": \"1739\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 1947,
+    "asset_name": "消防水池",
+    "answer": "{\n    \"asset_name\": \"消防水池\",\n    \"asset_id\": \"1947\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 9546,
+    "asset_name": "消防泵房",
+    "answer": "{\n    \"asset_name\": \"消防泵房\",\n    \"asset_id\": \"9546\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 9570,
+    "asset_name": "消防泵房控制室",
+    "answer": "{\n    \"asset_name\": \"消防泵房控制室\",\n    \"asset_id\": \"9570\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 4468,
+    "asset_name": "清洁间",
+    "answer": "{\n    \"asset_name\": \"清洁间\",\n    \"asset_id\": \"4468\",\n    \"operate_type\": \"生活垃圾收运及处置\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 7323,
+    "asset_name": "生活水箱",
+    "answer": "{\n  \"asset_name\": \"生活水箱\",\n  \"asset_id\": \"7323\",\n  \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 444,
+    "asset_name": "田径热身训练场",
+    "answer": "{\n    \"asset_name\": \"田径热身训练场\",\n    \"asset_id\": \"444\",\n    \"operate_type\": \"场地租赁\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 33,
+    "asset_name": "电控制室",
+    "answer": "{\n    \"asset_name\": \"电控制室\",\n    \"asset_id\": \"33\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 9745,
+    "asset_name": "男卫生间",
+    "answer": "{\n    \"asset_name\": \"男卫生间\",\n    \"asset_id\": \"9745\",\n    \"operate_type\": \"自动贩售机\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 6564,
+    "asset_name": "男厕所",
+    "answer": "{\n    \"asset_name\": \"男厕所\",\n    \"asset_id\": \"6564\",\n    \"operate_type\": \"自动贩售机\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 9246,
+    "asset_name": "空调（全空气）机房",
+    "answer": "{\n    \"asset_name\": \"空调（全空气）机房\",\n    \"asset_id\": \"9246\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 8786,
+    "asset_name": "空调机房",
+    "answer": "{\n    \"asset_name\": \"空调机房\",\n    \"asset_id\": \"8786\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 9246,
+    "asset_name": "空调机房（全空气）",
+    "answer": "{\n    \"asset_name\": \"空调机房（全空气）\",\n    \"asset_id\": \"9246\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 1250,
+    "asset_name": "第三卫生间",
+    "answer": "{\n    \"asset_name\": \"第三卫生间\",\n    \"asset_id\": \"1250\",\n    \"operate_type\": \"自动贩售机\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 3333,
+    "asset_name": "综合商场（无餐饮）",
+    "answer": "{\n    \"asset_name\": \"综合商场（无餐饮）\",\n    \"asset_id\": \"3333\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,社区综合服务站,智慧驿站,文化创意品销售区\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 17,
+    "asset_name": "综合商场（无餐饮条件）",
+    "answer": "{\n    \"asset_name\": \"综合商场（无餐饮条件）\",\n    \"asset_id\": \"17\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,场地租赁,儿童收费乐园,文化创意品销售区\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 9326,
+    "asset_name": "羽毛球馆",
+    "answer": "{\n    \"asset_name\": \"羽毛球馆\",\n    \"asset_id\": \"9326\",\n    \"operate_type\": \"自动贩售机,场地租赁\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 6395,
+    "asset_name": "计量表间",
+    "answer": "{\n    \"asset_name\": \"计量表间\",\n    \"asset_id\": \"6395\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 9051,
+    "asset_name": "设备走廊",
+    "answer": "{\n    \"asset_name\": \"设备走廊\",\n    \"asset_id\": \"9051\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 8036,
+    "asset_name": "贵宾休息室",
+    "answer": "{\n    \"asset_name\": \"贵宾休息室\",\n    \"asset_id\": \"8036\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,社区综合服务站,智慧驿站\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 5125,
+    "asset_name": "路灯",
+    "answer": "{\n  \"asset_name\": \"路灯\",\n  \"asset_id\": \"5125\",\n  \"operate_type\": \"灯杆广告位,屏显广告位\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 1384,
+    "asset_name": "轮椅坐席区",
+    "answer": "{\n  \"asset_name\": \"轮椅坐席区\",\n  \"asset_id\": \"1384\",\n  \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 8757,
+    "asset_name": "通风庭院",
+    "answer": "{\n    \"asset_name\": \"通风庭院\",\n    \"asset_id\": \"8757\",\n    \"operate_type\": \"自动贩售机,自助打印机,自助彩票机,图书租赁点,场地租赁\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 3290,
+    "asset_name": "道路",
+    "answer": "{\n    \"asset_name\": \"道路\",\n    \"asset_id\": \"3290\",\n    \"operate_type\": \"灯杆广告位,候车亭广告位,高炮广告位,屏显广告位,路边停车位,停车场车位,充电桩,换电站,加氢站,路光互补光伏发电\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 6458,
+    "asset_name": "雨水井",
+    "answer": "{\n    \"asset_name\": \"雨水井\",\n    \"asset_id\": \"6458\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 3682,
+    "asset_name": "高压电缆井",
+    "answer": "{\n    \"asset_name\": \"高压电缆井\",\n    \"asset_id\": \"3682\",\n    \"operate_type\": \"\"\n}",
+    "result": "success"
+  },
+  {
+    "asset_id": 4871,
+    "asset_name": "高杆灯",
+    "answer": "{\n    \"asset_name\": \"高杆灯\",\n    \"asset_id\": \"4871\",\n    \"operate_type\": \"灯杆广告位,屏显广告位\"\n}",
+    "result": "success"
+  }
+]
